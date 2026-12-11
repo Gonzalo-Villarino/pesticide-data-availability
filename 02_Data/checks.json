@@ -1,0 +1,226 @@
+{
+  "grid_cells": 3150,
+  "source_numeric_cells": 188,
+  "country_crop_pairs": 35,
+  "pairs_with_any_KG": 17,
+  "recent_pairs": 13,
+  "eumuda_matched_pairs": 30,
+  "ambiguous": [
+    [
+      "NL",
+      "V4100"
+    ]
+  ],
+  "same_year_numeric_group_rows": 77,
+  "matched_country_crop_pairs": 15,
+  "source_flags": {
+    "|C": 1
+  },
+  "KG_numeric_cells": 131,
+  "HA_numeric_cells": 57,
+  "classification_counts": {
+    "Major": 18,
+    "Minor": 12,
+    "No exact record": 4,
+    "Conflicting": 1
+  },
+  "median_years_all_pairs": 0,
+  "period_statistics": [
+    {
+      "Scope": "All 35 selected country\u2013crop pairs",
+      "Period": "2010\u20132014",
+      "Pairs": 35,
+      "Pairs_with_data": 13,
+      "Percent_with_data": 37.14,
+      "Median_years": 0,
+      "Min_years": 0,
+      "Max_years": 1,
+      "Confidential_cells": 0
+    },
+    {
+      "Scope": "All 35 selected country\u2013crop pairs",
+      "Period": "2015\u20132019",
+      "Pairs": 35,
+      "Pairs_with_data": 14,
+      "Percent_with_data": 40.0,
+      "Median_years": 0,
+      "Min_years": 0,
+      "Max_years": 2,
+      "Confidential_cells": 0
+    },
+    {
+      "Scope": "All 35 selected country\u2013crop pairs",
+      "Period": "2020\u20132024",
+      "Pairs": 35,
+      "Pairs_with_data": 13,
+      "Percent_with_data": 37.14,
+      "Median_years": 0,
+      "Min_years": 0,
+      "Max_years": 2,
+      "Confidential_cells": 1
+    }
+  ],
+  "confidential_cells": [
+    {
+      "Country": "Germany",
+      "Country_code": "DE",
+      "Crop": "Hops",
+      "Crop_code": "I4000",
+      "Pesticide_group": "Herbicides, haulm destructors and moss killers",
+      "Pesticide_code": "H",
+      "Unit": "KG",
+      "Year": 2023,
+      "Value": null,
+      "Source_flag": "|C",
+      "Numeric_available": 0,
+      "Observation_status": "Confidential",
+      "Dataset": "aei_pestuse"
+    }
+  ],
+  "denominator_sensitivity": [
+    {
+      "Scope": "Selected seven countries",
+      "Period": "2010\u20132014",
+      "Pairs": 35,
+      "Pairs_with_data": 13,
+      "Percent_with_data": 37.14
+    },
+    {
+      "Scope": "Countries returned in source dimension",
+      "Period": "2010\u20132014",
+      "Pairs": 30,
+      "Pairs_with_data": 13,
+      "Percent_with_data": 43.33
+    },
+    {
+      "Scope": "Selected seven countries",
+      "Period": "2015\u20132019",
+      "Pairs": 35,
+      "Pairs_with_data": 14,
+      "Percent_with_data": 40.0
+    },
+    {
+      "Scope": "Countries returned in source dimension",
+      "Period": "2015\u20132019",
+      "Pairs": 30,
+      "Pairs_with_data": 14,
+      "Percent_with_data": 46.67
+    },
+    {
+      "Scope": "Selected seven countries",
+      "Period": "2020\u20132024",
+      "Pairs": 35,
+      "Pairs_with_data": 13,
+      "Percent_with_data": 37.14
+    },
+    {
+      "Scope": "Countries returned in source dimension",
+      "Period": "2020\u20132024",
+      "Pairs": 30,
+      "Pairs_with_data": 13,
+      "Percent_with_data": 43.33
+    }
+  ],
+  "availability_distribution": [
+    {
+      "Period": "2010\u20132014",
+      "Category": "Country not returned",
+      "Pairs": 5,
+      "Scope": "35 selected country\u2013crop pairs; repeated across periods"
+    },
+    {
+      "Period": "2010\u20132014",
+      "Category": "0 years",
+      "Pairs": 17,
+      "Scope": "35 selected country\u2013crop pairs; repeated across periods"
+    },
+    {
+      "Period": "2010\u20132014",
+      "Category": "1 years",
+      "Pairs": 13,
+      "Scope": "35 selected country\u2013crop pairs; repeated across periods"
+    },
+    {
+      "Period": "2010\u20132014",
+      "Category": "2 years",
+      "Pairs": 0,
+      "Scope": "35 selected country\u2013crop pairs; repeated across periods"
+    },
+    {
+      "Period": "2015\u20132019",
+      "Category": "Country not returned",
+      "Pairs": 5,
+      "Scope": "35 selected country\u2013crop pairs; repeated across periods"
+    },
+    {
+      "Period": "2015\u20132019",
+      "Category": "0 years",
+      "Pairs": 16,
+      "Scope": "35 selected country\u2013crop pairs; repeated across periods"
+    },
+    {
+      "Period": "2015\u20132019",
+      "Category": "1 years",
+      "Pairs": 13,
+      "Scope": "35 selected country\u2013crop pairs; repeated across periods"
+    },
+    {
+      "Period": "2015\u20132019",
+      "Category": "2 years",
+      "Pairs": 1,
+      "Scope": "35 selected country\u2013crop pairs; repeated across periods"
+    },
+    {
+      "Period": "2020\u20132024",
+      "Category": "Country not returned",
+      "Pairs": 5,
+      "Scope": "35 selected country\u2013crop pairs; repeated across periods"
+    },
+    {
+      "Period": "2020\u20132024",
+      "Category": "0 years",
+      "Pairs": 17,
+      "Scope": "35 selected country\u2013crop pairs; repeated across periods"
+    },
+    {
+      "Period": "2020\u20132024",
+      "Category": "1 years",
+      "Pairs": 10,
+      "Scope": "35 selected country\u2013crop pairs; repeated across periods"
+    },
+    {
+      "Period": "2020\u20132024",
+      "Category": "2 years",
+      "Pairs": 3,
+      "Scope": "35 selected country\u2013crop pairs; repeated across periods"
+    }
+  ],
+  "source_geos": {
+    "DE": "Germany",
+    "ES": "Spain",
+    "FR": "France",
+    "IT": "Italy",
+    "NL": "Netherlands",
+    "PL": "Poland"
+  },
+  "qualifier_values": {
+    "crop_qualifier_free_field": [
+      "",
+      "None"
+    ],
+    "crop_qualifier": [
+      "",
+      "3SEEDD",
+      "None"
+    ],
+    "crop_qualifier_2": [
+      "",
+      "None"
+    ],
+    "crop_qualifier_3": [
+      "",
+      "None"
+    ]
+  },
+  "independent_index_check": "All requested cells verified against forward indexing"
+}

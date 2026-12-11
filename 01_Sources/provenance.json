@@ -1,0 +1,56 @@
+[
+  {
+    "file": "aei_pestuse.json",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/aei_pestuse?lang=EN&geo=CH&geo=DE&geo=ES&geo=FR&geo=IT&geo=NL&geo=PL&crops=F1110&crops=F1120&crops=V4100&crops=S0000&crops=I4000&pesticid=F&pesticid=H&pesticid=I",
+    "sha256": "d08ddd73ae47c0a016bb94abea5af35ea7f6334e3bfb29fad20d57f997a0fa83",
+    "retrieved": "2026-12-11T07:37:44.154713+00:00"
+  },
+  {
+    "file": "eumuda_apple.json",
+    "url": "https://minoruses.eu/ajax/search_eumuda?action=datatable_minor_major_crops&zone=all&draw=1&start=0&length=500&search%5Bvalue%5D=apple",
+    "sha256": "0bc2ccdd4da0f44bbf66ffec56942e3ed354f9b75ce7f7eb26df88b817ea2bea",
+    "retrieved": "2026-12-11T07:37:44.317521+00:00"
+  },
+  {
+    "file": "eumuda_pear.json",
+    "url": "https://minoruses.eu/ajax/search_eumuda?action=datatable_minor_major_crops&zone=all&draw=1&start=0&length=500&search%5Bvalue%5D=pear",
+    "sha256": "e8ed9a13f340ad4e8ef3d9b6a605479c5ddb2b8172d42f8b5af82e440eb95dc6",
+    "retrieved": "2026-12-11T07:37:44.471149+00:00"
+  },
+  {
+    "file": "eumuda_carrot.json",
+    "url": "https://minoruses.eu/ajax/search_eumuda?action=datatable_minor_major_crops&zone=all&draw=1&start=0&length=500&search%5Bvalue%5D=carrot",
+    "sha256": "d2484d59d22ad939b707504b91515b90e71c39d529614a3acff71bed8e4b988c",
+    "retrieved": "2026-12-11T07:37:44.620638+00:00"
+  },
+  {
+    "file": "eumuda_strawberry.json",
+    "url": "https://minoruses.eu/ajax/search_eumuda?action=datatable_minor_major_crops&zone=all&draw=1&start=0&length=500&search%5Bvalue%5D=strawberry",
+    "sha256": "31a3223be12ac4e200257c8269b03341fcf12ce9a15bad6934ea500312d4eea3",
+    "retrieved": "2026-12-11T07:37:44.782933+00:00"
+  },
+  {
+    "file": "eumuda_hop.json",
+    "url": "https://minoruses.eu/ajax/search_eumuda?action=datatable_minor_major_crops&zone=all&draw=1&start=0&length=500&search%5Bvalue%5D=hop",
+    "sha256": "731cbed335dbb133a16c5e5064b0f7e324eaeb136dc92989e1e8892738c43870",
+    "retrieved": "2026-12-11T07:37:44.922949+00:00"
+  },
+  {
+    "file": "eurostat_methodology.html",
+    "url": "https://ec.europa.eu/eurostat/cache/metadata/en/aei_pestuse_esms.htm",
+    "sha256": "73f74fcbd3ea4860379d8e55eef0cd046f272b914476ffd3a2fd914738ec7cf5",
+    "retrieved": "2026-12-11T07:37:45.119726+00:00"
+  },
+  {
+    "file": "eurostat_quality.html",
+    "url": "https://ec.europa.eu/eurostat/cache/metadata/en/aei_pestuse_esqrs.htm",
+    "sha256": "60cc61652b38adadfad0d9c20a67d4e620932be3824ed544ae115b3d667555da",
+    "retrieved": "2026-12-11T07:37:45.336209+00:00"
+  },
+  {
+    "file": "EUMUDA_User_Guide_2017.pdf",
+    "url": "https://www.eumuda.eu/media/files/Users_guide_EUMUDA_rev_0.pdf",
+    "sha256": "28e355954c8ca0558c3fb14a67d12afbd8665b21d5004ae654fc4dbff8145737",
+    "retrieved": "2026-12-11T07:37:45.821691+00:00"
+  }
+]

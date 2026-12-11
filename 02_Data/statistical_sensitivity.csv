@@ -1,0 +1,34 @@
+Definition,Period,Pairs_with_data,Selected_pairs,Fraction
+Any F/H/I numeric KG,2010–2014,13,35,13/35
+Any F/H/I numeric KG,2015–2019,14,35,14/35
+Any F/H/I numeric KG,2020–2024,13,35,13/35
+All F/H/I numeric KG in same year,2010–2014,13,35,13/35
+All F/H/I numeric KG in same year,2015–2019,14,35,14/35
+All F/H/I numeric KG in same year,2020–2024,12,35,12/35
+Any F/H/I excluding Switzerland,2010–2014,13,30,13/30
+Any F/H/I excluding Switzerland,2015–2019,14,30,14/30
+Any F/H/I excluding Switzerland,2020–2024,13,30,13/30
+Any F/H/I first four years only,2010–2014,11,35,11/35
+Any F/H/I first four years only,2015–2019,12,35,12/35
+Any F/H/I first four years only,2020–2024,9,35,9/35
+Leave one country out: CH,2010–2014,13,30,13/30
+Leave one country out: CH,2015–2019,14,30,14/30
+Leave one country out: CH,2020–2024,13,30,13/30
+Leave one country out: DE,2010–2014,11,30,11/30
+Leave one country out: DE,2015–2019,12,30,12/30
+Leave one country out: DE,2020–2024,12,30,12/30
+Leave one country out: ES,2010–2014,13,30,13/30
+Leave one country out: ES,2015–2019,12,30,12/30
+Leave one country out: ES,2020–2024,10,30,10/30
+Leave one country out: FR,2010–2014,10,30,10/30
+Leave one country out: FR,2015–2019,12,30,12/30
+Leave one country out: FR,2020–2024,10,30,10/30
+Leave one country out: IT,2010–2014,13,30,13/30
+Leave one country out: IT,2015–2019,14,30,14/30
+Leave one country out: IT,2020–2024,13,30,13/30
+Leave one country out: NL,2010–2014,9,30,9/30
+Leave one country out: NL,2015–2019,10,30,10/30
+Leave one country out: NL,2020–2024,10,30,10/30
+Leave one country out: PL,2010–2014,9,30,9/30
+Leave one country out: PL,2015–2019,10,30,10/30
+Leave one country out: PL,2020–2024,10,30,10/30

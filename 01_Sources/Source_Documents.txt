@@ -1,0 +1,1 @@
+Reference metadata and the2017EUMUDAguide are downloaded locally but not redistributed in GitHub. Follow the source links in the README. Public JSON data snapshots and retrieval provenance are included.

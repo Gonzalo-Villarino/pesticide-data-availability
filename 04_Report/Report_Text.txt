@@ -1,0 +1,70 @@
+Pesticide data availability and crop classifications
+Independent public-data work sample | Gonzalo Villarino Pizarro |11 December 2026
+
+Purpose and principal findings
+This independent work sample analyses existing public statistics and classifications. It is not original field or laboratory research, an official Eurostat/MUCF analysis, or a commissioned study. Eurostat and national statistical authorities produced the pesticide-use and acreage observations; MUCF publishes classifications supplied by national contact points. Gonzalo Villarino Pizarro prepared the extraction, screening, descriptive analysis and visualisations.
+
+The practical question is which crop–country comparisons are supported by a common reporting year and sufficiently documented scope. The selected frame comprises apples, pears, carrots, strawberries and hops in Switzerland, Germany, Spain, France, Italy, the Netherlands and Poland, from 2010 to 2024. This frame was chosen to extend an existing crop-area work sample; it is not representative of all European crops or countries.
+
+Numeric pesticide-use quantities occur in 17 of 35 selected country–crop pairs at least once, for the three selected major groups F/H/I. Across the three five-year periods, 13, 14 and 13 pairs contain at least one numeric year. These are availability counts, not pesticide-use totals, survey-compliance scores or trends in risk. [1–3]
+
+Switzerland was requested but not returned in the geography dimension of the bounded Eurostat response. Italy is returned but has no numeric values for the selected crops and groups. Neither result establishes that pesticides were not used. Public availability and national reporting practice need to be investigated before comparing quantities.
+
+The actionable result is a list of 33 crop/group/country-pair combinations with at least one identical numeric reference year, out of 315 screened combinations. Each remains a candidate for national-methods review. Shared codes and dates are necessary checks, not proof of comparability.
+
+Data sources and harmonisation
+Eurostat aei_pestuse was retrieved through the official JSON-stat API. Its recorded update is 30 November 2026; the download timestamps and complete filter URLs are retained in 01_Sources/provenance.json. Filters select five crop codes, seven countries, F/H/I pesticide groups and kilograms/hectares. The response has 131 numeric KG cells and 57 numeric HA cells. All 3,150 requested combinations are retained in the audit grid, including combinations whose country was not returned. [1,2]
+
+F denotes fungicides/bactericides; H denotes herbicides, haulm destructors and moss killers; I denotes insecticides/acaricides. Molluscicides, plant growth regulators and other plant-protection groups are outside this sample. Major groups must not be added to their constituent classes, and kilograms are not interchangeable with product dose, toxicity or environmental risk. [2]
+
+Crop codes are F1110 (apples), F1120 (pears), V4100 (carrots), S0000 (strawberries), I4000 (hops). The proposed EUMUDA species crosswalk is MABSD, PYUCO, DAUCS, FRAAN and HUMLU respectively. Exact species codes and countries are matched; group-level and qualifier-specific classifications are excluded from automatic assignment. Broad Eurostat crop aggregates can include scopes beyond a single species; the crosswalk is a screening aid, not a claim of complete taxonomic equivalence. [4,5]
+
+EUMUDA public search responses were downloaded for apple, pear, carrot, strawberry and hop, preserving all returned rows. The saved query parameters and full response counts make the bounded extraction auditable. A current classification is not used to describe legal status in 2010–2024. The 2017 guide is archived as historical background; the current public interface and definitions govern this extraction. [4,6]
+
+Numeric zero is retained as a reported value. A missing value is never replaced by zero quantity. Source flags are preserved. The raw extension maps |C to confidential: Germany/hops/H/KG/2023 is suppressed, while F and I remain numeric in that year. Hectare observations refer to treated area and are excluded from the availability statistic; no treated-area aggregation or pesticide-intensity ratio is published. [1,2]
+
+Statistics and why they were selected
+The main statistics are exact descriptive counts and frequency distributions. For each country–crop–period, count distinct years containing a numeric KG value for at least one of F/H/I. Report how many pairs have 0, 1 or 2 such years, plus the actual reference years. The periods 2010–2014, 2015–2019 and 2020–2024 follow the five-year collection cycles described by Eurostat. Periodic surveys do not imply an annual reporting requirement. More observed years do not mean greater pesticide use. [2,3]
+
+Of the 19 pairs with numeric KG in neither the first nor the last period, five are the unreturned Swiss pairs and five are Italian pairs with no numeric values in this slice; the reason for the Italian absence has not been established.
+
+The same country–crop pairs recur across periods, and national survey decisions affect multiple crops. The 35 pairs are descriptive units, not 35 independent experimental replicates. The seven countries and five crops were purposively selected. There is no defined random-sampling mechanism supporting population-level p-values or confidence intervals for these counts.
+
+ANOVA, rank tests, chi-square/Fisher tests and regression would not solve the underlying selection, dependence and scope problems. A mixed model with few country clusters and strongly uneven availability would add assumptions without a clear inferential target. No hypothesis test, prediction model or significance stars are used. This is a deliberate choice of method, not a claim that administrative data can never support inferential analysis.
+
+Sensitivity 1: change the denominator. The selected-frame summaries are 13/35, 14/35 and 13/35. Restricting to the six countries returned in the response gives 13/30, 14/30 and 13/30 (43.3%, 46.7%, 43.3%). These describe only this extract. The point is to show the denominator’s influence, not declare national compliance or a European reporting rate.
+
+Sensitivity 2: the any-group rule is permissive. Inspect whether all three groups are numeric, distinguish confidential from unreturned values, and list country-specific changes. Similar aggregate totals may hide different underlying pairs. Source snapshots can be revised; in particular, the latest cycle must not be described as final without checking national release status.
+
+Paired turnover: 10 pairs have numeric KG in both 2010–2014 and 2020–2024, 3 only in the first, 3 only in the last and 19 in neither. Requiring a year with all three groups numeric changes the most recent count from 13/35 to 12/35 because the German hop herbicide value is confidential. A complete leave-one-country-out analysis is supplied to show how each selected country affects the summary, including the influence of unreturned Swiss records; no country-specific result is selected as a trend. Limiting each cycle to its first four years gives 11/35, 12/35 and 9/35. These changes in scope are sensitivities, not confidence bounds or corrections.
+
+Sensitivity 3: unresolved EUMUDA classifications are excluded from any status-specific summary rather than forced into minor/major categories. No pooled claim that minor crops have worse data availability is made; country selection and survey practice would confound that interpretation.
+
+Classification findings and useful comparison candidates
+The exact unqualified EUMUDA match gives 18 major and 12 minor classifications across the 35 selected pairs. Four pairs have no exact species match in the bounded extraction; Dutch carrots have both minor and major records. The two Dutch carrot records have the same displayed country, species and 2025 confirmation year, with no qualifier differentiating them in the returned fields. Both are retained for review; the analysis does not resolve the conflict. Absence of an exact record is not a legal minor/major determination. [4]
+
+Examples show why biology and national context matter. Pears have minor records for Germany and Poland but major records for several other selected countries. Hops have a major record for Germany and minor records for the other selected countries. Qualified Dutch hop records include seed production and must not overwrite the unqualified crop assignment. These are current public-source descriptions, not historical authorisation advice. [4]
+
+The 33 same-year candidate combinations represent crop×major-pesticide-group×unordered-country-pair matches; they are not 33 independent studies. Examples include apples/F in Germany–France in 2018 and Spain–France in 2024. Before comparing quantities, read the corresponding national quality reports and verify open-field/protected cultivation, crop scope, survey frame, estimates, revisions and quantity definition. [1–3]
+
+A separate same-country/same-crop/same-year screen against the existing 2014–2023 acreage extract yields 77 numeric KG group records across 15 country–crop pairs. The acreage conversion from thousand hectares to hectares is checked row by row. However, matching identifiers do not establish equivalent survey populations; pesticide years outside 2014–2023 cannot match the acreage extract. The public join audit therefore omits pesticide amounts and acreage values; it reports candidate keys and flags only. [1,7]
+
+The next useful task for a project team would be to select one crop and a specific biological or policy question, examine its national documentation, agree a defensible denominator and then analyse comparable observations. This sample identifies where to start and where additional information is needed. It does not rank countries, pesticides or crop-protection needs.
+
+Reproducibility and source register
+Raw JSON, public EUMUDA search responses, source metadata and the historical guide are preserved in 01_Sources. Python code in 05_Code builds the requested grid, validates forward and reverse JSON-stat indexing, checks unit conversion and records ambiguous classifications. R/ggplot2 code generates the figures. Derived CSVs in 02_Data feed Tableau; interpretation is separated from source observations.
+
+Limits: only five selected crops, seven requested countries and three pesticide groups; missingness is not random; source publication and survey timing differ; species and aggregate crop scopes may differ; classification records are current snapshots; all figures are descriptive. Neither pesticide efficacy, exposure, toxicity, market need nor causal effects can be inferred.
+
+The repository preserves a fixed snapshot for reproducibility. Re-running with a fresh download can legitimately change results; any refreshed report must state its new extraction and update dates. Public reuse should retain source attribution and the sources’ terms. Code licensing does not relicense third-party data.
+
+All sources below were accessed 11 December 2026. The user guide is explicitly dated December 2017. The full Eurostat query and raw-response hash are recorded in the provenance file. EUMUDA records show 2025 as their displayed confirmation year where returned; this is not the extraction date.
+
+SOURCES
+[1] Eurostat pesticide-use dataset: https://doi.org/10.2908/AEI_PESTUSE
+[2] Eurostat pesticide-use methodology: https://ec.europa.eu/eurostat/cache/metadata/en/aei_pestuse_esms.htm
+[3] Eurostat national quality reports: https://ec.europa.eu/eurostat/cache/metadata/en/aei_pestuse_esqrs.htm
+[4] MUCF Minor/Major Crops database and definitions: https://minoruses.eu/eumuda/minor_major_crops
+[5] MUCF National Crop Areas guidance: https://minoruses.eu/eumuda/national_crop_areas
+[6] Historical EUMUDA user guide, December 2017: https://www.eumuda.eu/media/files/Users_guide_EUMUDA_rev_0.pdf
+[7] Eurostat crop-area dataset: https://doi.org/10.2908/APRO_CPSH1

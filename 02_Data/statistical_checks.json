@@ -1,0 +1,10 @@
+{
+  "pairs_with_data_every_period": 9,
+  "pairs_with_data_ever": 17,
+  "paired_transitions": {
+    "Neither period": 19,
+    "First period only": 3,
+    "Both periods": 10,
+    "Last period only": 3
+  }
+}

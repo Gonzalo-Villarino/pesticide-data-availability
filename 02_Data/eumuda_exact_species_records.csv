@@ -1,0 +1,34 @@
+common_name,crop_eppo_code,crop_qualifier_free_field,crop_qualifier,crop_qualifier_2,crop_qualifier_3,is_minor,prefname,crop_qualifier_name,crop_qualifier_name_2,crop_qualifier_name_3,crop_comments,last_update_year,crop_source,country_name
+apple,MABSD,,,,,major,Malus domestica,,,,,2025,Country,Spain
+apple,MABSD,,,,,major,Malus domestica,,,,,2025,Country,Germany
+apple,MABSD,,,,,major,Malus domestica,,,,,2025,Country,Italy
+apple,MABSD,,,,,major,Malus domestica,,,,,2025,Country,Switzerland
+apple,MABSD,,,,,major,Malus domestica,,,,,2025,Country,the Netherlands
+apple,MABSD,,,,,major,Malus domestica,,,,,2025,Country,France
+strawberry,FRAAN,,,,,major,Fragaria x ananassa,,,,,2025,Country,Germany
+strawberry,FRAAN,,,,,major,Fragaria x ananassa,,,,,2025,Country,Spain
+strawberry,FRAAN,,,,,minor,Fragaria x ananassa,,,,,2025,Country,Italy
+strawberry,FRAAN,,,,,major,Fragaria x ananassa,,,,,2025,Country,Switzerland
+strawberry,FRAAN,,,,,minor,Fragaria x ananassa,,,,,2025,Country,the Netherlands
+strawberry,FRAAN,,,,,minor,Fragaria x ananassa,,,,,2025,Country,Poland
+pear,PYUCO,,,,,minor,Pyrus communis,,,,,2025,Country,Poland
+pear,PYUCO,,,,,major,Pyrus communis,,,,,2025,Country,Italy
+pear,PYUCO,,,,,major,Pyrus communis,,,,,2025,Country,the Netherlands
+pear,PYUCO,,,,,major,Pyrus communis,,,,,2025,Country,Spain
+pear,PYUCO,,,,,major,Pyrus communis,,,,,2025,Country,Switzerland
+pear,PYUCO,,,,,major,Pyrus communis,,,,,2025,Country,France
+pear,PYUCO,,,,,minor,Pyrus communis,,,,,2025,Country,Germany
+hop,HUMLU,,,,,minor,Humulus lupulus,,,,,2025,Country,the Netherlands
+hop,HUMLU,,,,,minor,Humulus lupulus,,,,,2025,Country,Poland
+hop,HUMLU,,3SEEDD,,,major,Humulus lupulus,,,,,2025,Country,the Netherlands
+hop,HUMLU,,,,,minor,Humulus lupulus,,,,,2025,Country,Switzerland
+hop,HUMLU,,,,,minor,Humulus lupulus,,,,,2025,Country,Spain
+hop,HUMLU,,,,,minor,Humulus lupulus,,,,,2025,Country,Italy
+hop,HUMLU,,,,,minor,Humulus lupulus,,,,,2025,Country,France
+hop,HUMLU,,,,,major,Humulus lupulus,,,,,2025,Country,Germany
+carrot ,DAUCS,,,,,major,Daucus carota subsp. sativus,,,,,2025,Country,Spain
+carrot ,DAUCS,,,,,minor,Daucus carota subsp. sativus,,,,,2025,Country,Germany
+carrot ,DAUCS,,,,,major,Daucus carota subsp. sativus,,,,,2025,Country,the Netherlands
+carrot ,DAUCS,,,,,major,Daucus carota subsp. sativus,,,,,2025,Country,Switzerland
+carrot ,DAUCS,,,,,major,Daucus carota subsp. sativus,,,,,2025,Country,France
+carrot ,DAUCS,,,,,minor,Daucus carota subsp. sativus,,,,,2025,Country,the Netherlands
