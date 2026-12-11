@@ -1,0 +1,27 @@
+A guide for research and policy stakeholders
+
+THE QUESTION
+Where are public pesticide-use records available, and what must be checked before comparing crops and countries?
+
+This independent work sample combines Eurostat pesticide-use records with current MUCF/EUMUDA crop classifications. It helps identify candidate comparisons and evidence gaps; it does not rank countries by pesticide use or environmental risk.
+
+SCOPE
+Five crops: apples, pears, carrots, strawberries and hops. Seven requested countries: Switzerland, Germany, Spain, France, Italy, the Netherlands and Poland. Reference years: 2010–2024, grouped into three five-year periods. Availability is based on at least one numeric kilogram record in the selected fungicide, herbicide or insecticide groups.
+
+WHAT STANDS OUT
+17 of 35 selected country–crop pairs have an accessible numeric KG record at least once. The period counts are 13, 14 and 13 pairs; similar totals can conceal changes in which pairs have data. Current classifications differ between countries (for example, hops is major in Germany and minor in the other six selected countries): 18 major, 12 minor, four without an exact species match and one conflicting case (Dutch carrots).
+
+HOW TO READ THE TABS
+Reporting periods: years with accessible numeric records for each crop and country.
+Descriptive statistics: a summary of availability across the three periods.
+Country comparison: how many of the five crops have accessible records in each period.
+Crop classifications: a current snapshot of exact, unqualified species records—not historical classifications or authorisations.
+
+WHAT THE CHARTS DO NOT SAY
+Missing or confidential data do not mean zero pesticide use. Switzerland was requested but was not returned in this source extract; Italy was returned but has no numeric records in the selected slice. Five-year grouping reflects periodic survey collection; more years with data is not a compliance score. The selected crops and countries are not representative of Europe. Classification is not a measure of safety, legal authorisation or pesticide risk.
+
+PRACTICAL NEXT STEP
+Select a crop and research question, check shared reference years and national definitions, then verify survey scope, units and classification matches before comparing quantities. This screen supports that preparation; it does not establish comparability on its own.
+
+SOURCES AND PROVENANCE
+Eurostat aei_pestuse (updated 30 Nov 2026); public MUCF/EUMUDA Minor/Major Crops database. Retrieved 11 Dec 2026. Independent secondary analysis by Gonzalo Villarino Pizarro; not commissioned or endorsed by Eurostat or MUCF. Code, source links, report and checks: github.com/Gonzalo-Villarino/pesticide-data-availability

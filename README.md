@@ -41,7 +41,7 @@ The same purposively selected pairs recur across periods and share national coll
 
 [Full analytical report](04_Report/Pesticide_Analysis_Report.pdf) · [Word version](04_Report/Pesticide_Analysis_Report.docx)
 
-[Open the Tableau workbook](https://public.tableau.com/app/profile/gonzalo.villarino/viz/PesticideDataAvailabilityandCropClassifications/Reportingperiods) — four native sheet tabs: Reporting periods, Descriptive statistics, Country comparison and Crop classifications. Tableau and the report use the same derived data, with source dates and limitations.
+[Open the Tableau workbook](https://public.tableau.com/app/profile/gonzalo.villarino/viz/PesticideDataAvailabilityandCropClassifications/Reportingperiods) — five native tabs: Overview, Reporting periods, Descriptive statistics, Country comparison and Crop classifications. Tableau and the report use the same derived data, with source dates and limitations.
 
 ## Reproduce the frozen snapshot
 
@@ -75,3 +75,5 @@ Code and visualisations: Gonzalo Villarino Pizarro. MIT licensing applies to ori
 The country chart counts the five selected crops with at least one numeric KG year in each period. It measures accessible data, not pesticide quantities, reporting compliance or risk. Switzerland was requested but was not returned in the source geography dimension; Italy has no numeric observations in the selected slice. Neither means zero pesticide use. The classification heatmap displays the current MUCF/EUMUDA snapshot, not historical classifications or authorisations. Dutch carrots retain conflicting records.
 
 Download the [country summaries](02_Data/country_statistics.csv) or [Tableau input](02_Data/Pesticide_reporting_periods.csv) as CSV for inspection in Excel or other tools.
+
+Start with the [stakeholder overview](https://public.tableau.com/app/profile/gonzalo.villarino/viz/PesticideDataAvailabilityandCropClassifications/Overview) for the question, scope, findings, interpretation limits and practical next step. Its [text is archived here](03_Tableau/Stakeholder_Overview.txt).
