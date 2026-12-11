@@ -1,2 +1,4 @@
 https://public.tableau.com/app/profile/gonzalo.villarino/viz/PesticideDataAvailabilityandCropClassifications/Reportingperiods
-Workbook contains Reporting periods and Descriptive statistics sheets, published with tabs.
+Published sheet tabs: Reporting periods; Descriptive statistics; Country comparison; Crop classifications.
+Country comparison checked visually against all 21 rows of 02_Data/country_statistics.csv.
+Classification heatmap: current snapshot only, 35 country-crop pairs; conflicting Dutch carrot records retained.
